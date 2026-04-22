@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+joblib
+openpyxl
+flask
+flask-cors
+streamlit
+requests
+folium
+osmnx
+networkx
+
